@@ -1,0 +1,58 @@
+stages:
+  - build
+  - test
+  - deploy
+
+building:
+  stage: build
+  
+  script:
+    - cd src/SimpleBashUtils_Code/
+    - make
+  artifacts:
+    paths:
+      - src/SimpleBashUtils_Code/cat/s21_cat
+      - src/SimpleBashUtils_Code/grep/s21_grep
+    expire_in: 30 days
+
+clang-format:
+  stage: test
+
+  script:
+    - cd src/SimpleBashUtils_Code/cat/
+    - clang-format -n -Werror *.c
+    - cd ../grep/
+    - clang-format -n -Werror *.c *.h
+  needs:
+    - building
+
+testing:
+  stage: test
+
+  script:
+    - cd src/SimpleBashUtils_Code/
+    - chmod +x autotests/s21_cat_test.sh autotests/s21_grep_test.sh
+    - if ./autotests/s21_cat_test.sh | grep -q "FAIL"; then echo "Тесты cat провалены"; exit 1; else echo "Тесты cat пройдены"; fi
+    - if ./autotests/s21_grep_test.sh | grep -q "FAIL"; then echo "Тесты grep провалены"; exit 1; else echo "Тесты grep пройдены"; fi
+  needs:
+    - building
+    - clang-format
+
+deploying:
+  stage: deploy
+  
+  needs:
+    - building
+    - testing
+    - clang-format
+  when: manual
+  allow_failure: false
+  before_script:
+    - eval $(ssh-agent -s)
+    - ssh-add /home/justdimdim/.ssh/deploy_key
+    - mkdir -p ~/.ssh
+    - chmod 700 ~/.ssh
+    - ssh-keyscan -H 192.168.56.20 >> ~/.ssh/known_hosts
+  script:
+    - chmod +x deploy.sh
+    - ./deploy.sh
