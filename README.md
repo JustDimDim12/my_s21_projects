@@ -17,7 +17,10 @@
 В этой папке хранятся все проекты из класстера APP1_Bootcamp (Bootcamp для Python).
 
 ## APP1_Backend
-В этой папке хранятся все проекты из класстера APP1_Backend (Backend на Python).
+В этой папке хранятся все проекты из кластера APP1_Backend (Backend на Python).
 
 ## DevOps
 В этой папке хранятся все проекты по DevOps.
+
+## Backend
+В этой папке хранятся все проекты из блока Backend.

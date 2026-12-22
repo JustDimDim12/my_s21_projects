@@ -1,0 +1,241 @@
+{
+  "v": 12,
+  "name": "exercise3",
+  "folders": [],
+  "requests": [
+    {
+      "v": "17",
+      "endpoint": "https://api.telegram.org/bot9105384415:AAFrOG14okPFQAX8hgOCzbO3wDb8M7VMv1E/getMe",
+      "name": "getMe",
+      "params": [],
+      "headers": [],
+      "method": "GET",
+      "auth": {
+        "authType": "inherit",
+        "authActive": true
+      },
+      "preRequestScript": "",
+      "testScript": "",
+      "body": {
+        "contentType": null,
+        "body": null
+      },
+      "requestVariables": [],
+      "responses": {},
+      "description": null,
+      "id": "747a9823-e8ae-44ca-9fd1-8fbd8919c5e2"
+    },
+    {
+      "v": "17",
+      "endpoint": "https://api.telegram.org/bot9105384415:AAFrOG14okPFQAX8hgOCzbO3wDb8M7VMv1E/getUpdates",
+      "name": "getUpdates",
+      "params": [],
+      "headers": [],
+      "method": "GET",
+      "auth": {
+        "authType": "inherit",
+        "authActive": true
+      },
+      "preRequestScript": "",
+      "testScript": "",
+      "body": {
+        "contentType": null,
+        "body": null
+      },
+      "requestVariables": [],
+      "responses": {},
+      "description": null,
+      "id": "a0e7b7db-ec05-4656-8aa1-de5f10a6f609"
+    },
+    {
+      "v": "17",
+      "endpoint": "https://api.telegram.org/bot9105384415:AAFrOG14okPFQAX8hgOCzbO3wDb8M7VMv1E/sendMessage",
+      "name": "sendMessage",
+      "params": [],
+      "headers": [],
+      "method": "POST",
+      "auth": {
+        "authType": "inherit",
+        "authActive": true
+      },
+      "preRequestScript": "",
+      "testScript": "",
+      "body": {
+        "contentType": "application/json",
+        "body": "{\n  \"chat_id\": \"1160844495\",\n  \"text\": \"Hello, World!!!\"\n}"
+      },
+      "requestVariables": [],
+      "responses": {},
+      "description": null,
+      "id": "c9604a4f-3e52-4c4c-b144-63ccce48ae55"
+    },
+    {
+      "v": "17",
+      "endpoint": "https://api.telegram.org/bot9105384415:AAFrOG14okPFQAX8hgOCzbO3wDb8M7VMv1E/sendPhoto",
+      "name": "sendPhoto",
+      "params": [],
+      "headers": [],
+      "method": "POST",
+      "auth": {
+        "authType": "inherit",
+        "authActive": true
+      },
+      "preRequestScript": "",
+      "testScript": "",
+      "body": {
+        "contentType": "multipart/form-data",
+        "body": [
+          {
+            "key": "chat_id",
+            "value": "1160844495",
+            "active": true,
+            "isFile": false
+          },
+          {
+            "key": "photo",
+            "value": [
+              {}
+            ],
+            "active": true,
+            "isFile": true
+          },
+          {
+            "key": "caption",
+            "value": "Приветик",
+            "active": true,
+            "isFile": false
+          }
+        ]
+      },
+      "requestVariables": [],
+      "responses": {},
+      "description": null,
+      "id": "7dfb31f4-1ca6-482f-83a0-48c60befe6c3"
+    },
+    {
+      "v": "17",
+      "endpoint": "https://api.telegram.org/bot9105384415:AAFrOG14okPFQAX8hgOCzbO3wDb8M7VMv1E/sendPhoto",
+      "name": "sendPhoto(pdf)",
+      "params": [],
+      "headers": [],
+      "method": "POST",
+      "auth": {
+        "authType": "inherit",
+        "authActive": true
+      },
+      "preRequestScript": "",
+      "testScript": "",
+      "body": {
+        "contentType": "multipart/form-data",
+        "body": [
+          {
+            "key": "chat_id",
+            "value": "1160844495",
+            "active": true,
+            "isFile": false
+          },
+          {
+            "key": "photo",
+            "value": [
+              {}
+            ],
+            "active": true,
+            "isFile": true
+          },
+          {
+            "key": "caption",
+            "value": "Лови ещё приветик",
+            "active": true,
+            "isFile": false
+          }
+        ]
+      },
+      "requestVariables": [],
+      "responses": {},
+      "description": null,
+      "id": "feec78d4-f0c4-42ff-a911-4ed2013cd68f"
+    },
+    {
+      "v": "17",
+      "endpoint": "https://api.telegram.org/bot9105384415:AAFrOG14okPFQAX8hgOCzbO3wDb8M7VMv1E/sendPhoto",
+      "name": "sendPhoto(docx)",
+      "params": [],
+      "headers": [],
+      "method": "POST",
+      "auth": {
+        "authType": "inherit",
+        "authActive": true
+      },
+      "preRequestScript": "",
+      "testScript": "",
+      "body": {
+        "contentType": "multipart/form-data",
+        "body": [
+          {
+            "key": "chat_id",
+            "value": "1160844495",
+            "active": true,
+            "isFile": false
+          },
+          {
+            "key": "photo",
+            "value": [
+              {}
+            ],
+            "active": true,
+            "isFile": true
+          },
+          {
+            "key": "caption",
+            "value": "Приветиков много не бывает",
+            "active": true,
+            "isFile": false
+          }
+        ]
+      },
+      "requestVariables": [],
+      "responses": {},
+      "description": null,
+      "id": "a8eaec3c-0556-4948-942c-0bd77ea26652"
+    },
+    {
+      "v": "17",
+      "endpoint": "https://api.telegram.org/bot9105384415:AAFrOG14okPFQAX8hgOCzbO3wDb8M7VMv1E/getUserProfilePhotos",
+      "name": "getUserProfilePhotos",
+      "params": [
+        {
+          "key": "user_id",
+          "value": "1160844495",
+          "active": true,
+          "description": ""
+        }
+      ],
+      "headers": [],
+      "method": "GET",
+      "auth": {
+        "authType": "inherit",
+        "authActive": true
+      },
+      "preRequestScript": "",
+      "testScript": "",
+      "body": {
+        "contentType": null,
+        "body": null
+      },
+      "requestVariables": [],
+      "responses": {},
+      "description": null,
+      "id": "aedc21cd-32ad-485a-873f-d548704fbea4"
+    }
+  ],
+  "headers": [],
+  "auth": {
+    "authType": "none",
+    "authActive": true
+  },
+  "variables": [],
+  "description": "",
+  "preRequestScript": "",
+  "testScript": "",
+  "id": "coll_mx58gu96_489a02e1-63dc-4ea0-8d2e-e1967c49ae16"
+}

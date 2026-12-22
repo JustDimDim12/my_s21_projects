@@ -1,0 +1,515 @@
+{
+  "v": 12,
+  "name": "exercise2",
+  "folders": [],
+  "requests": [
+    {
+      "v": "17",
+      "name": "KazEvOl",
+      "endpoint": "https://hh.ru/shards/vacancy/contact_info",
+      "method": "GET",
+      "params": [
+        {
+          "key": "employer_id",
+          "value": "3037696",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "id",
+          "value": "139764864",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "searchRid",
+          "value": "1796160145417bc2a8c4133218261006",
+          "active": true,
+          "description": ""
+        }
+      ],
+      "headers": [
+        {
+          "key": "accept",
+          "value": "application/json",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "accept-language",
+          "value": "ru",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "baggage",
+          "value": "sentry-trace_id=3dbdf661187343cc90750a1cf8d96a30,sentry-sample_rand=0.762552,sentry-environment=production,sentry-release=xhh%4026.49.2.3,sentry-public_key=0cc3a09b6698423b8ca47d3478cfccac,sentry-transaction=%2Fsearch%2Fvacancy,sentry-sample_rate=0.001,sentry-sampled=false",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "priority",
+          "value": "u=1, i",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "referer",
+          "value": "https://hh.ru/search/vacancy?resume=b1e5dee4ff106681340039ed1f4a78424f6655&from=resumelist&hhtmFromLabel=vacancies_for_resume_button&hhtmFrom=my_resumes",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "sec-ch-ua",
+          "value": "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\"",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "sec-ch-ua-mobile",
+          "value": "?0",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "sec-ch-ua-platform",
+          "value": "\"Linux\"",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "sec-fetch-dest",
+          "value": "empty",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "sec-fetch-mode",
+          "value": "cors",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "sec-fetch-site",
+          "value": "same-origin",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "sentry-trace",
+          "value": "3dbdf661187343cc90750a1cf8d96a30-a27efaa47c144a87-0",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "user-agent",
+          "value": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "x-gib-fgsscgib-w-hh",
+          "value": "ViDT691ae13071d7a564c8c7593cc7a8958ac263",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "x-gib-gsscgib-w-hh",
+          "value": "IeSxJNVm5X6NzS2wPnGoxlI2OBmXV/Xu1EuUls3Ihq1hCJHF4uFdR5c5TVeMUbtnzmrgL81Dibc1jx8HNHFUCnByB++nfHfYX+EWaMBWUpg59ShG9B+hxfRbvhNqj3+DzrdGdk1O957Us5RYIOyXVFQ9JHwX3FSo53Ug22R7WJ5JD7P86K3hUUEMbTF6gmCy7G2Axkxi+ZiJi6NCIaMhrnuRJZhHg6WOR6xrvO3uiKPyJ+YVMBmrjA9UQblb2PDd1Kk=",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "x-hhtmfrom",
+          "value": "my_resumes",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "x-hhtmsource",
+          "value": "vacancy_search_list",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "x-requested-with",
+          "value": "XMLHttpRequest",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "x-xsrftoken",
+          "value": "e17e0694b38a9f30e8d2cd4ecdce2a74",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "Cookie",
+          "value": "__ddg9_=217.70.18.63; __ddg1_=WpvjeeGDoRNW5cK8BVC8; display=desktop; crypted_hhuid=57C24378B01E9676723C26FEE0A2D49FFC79B9A2687557ABB7494DD84E988CCC; _ibc=False; _xsrf=e17e0694b38a9f30e8d2cd4ecdce2a74; hhuid=VL1JNVbZyLqrfGsPMp01PA--; GMT=3; baseline_support_reported=1; TZ=Europe%2FMoscow; HOSTILE_ON=0; iap.uid=83a325e816fe4855851b8d0aa2e718be; region_clarified=hh.ru; redirect_host=hh.ru; tmr_lvid=c8463c161b2812e815e0821c68ac09ea; tmr_lvidTS=1796158118231; domain_sid=C41KWGE_Oo1uaWV8g2Vv0%3A1796158124774; _ym_uid=1796158136339320344; _ym_d=1796158136; _ym_isad=2; hhtoken=JVV5WmvP6DHSEM1B1gV4tCiKsyMS; crypted_id=1EBC751F84C355FC69E92269C9E7D7DEA5471C6F722104504734B32F0D03E9F8; hhul=9416f0c0bd5615710be8c8894acbd14b9c8da78c5f0a8c80c4101ed244c16b50; hhrole=applicant; _hi=177802734; uxs_uid=aefcc800-edc8-11f1-b719-3b827ed6cb75; mdd=0; filters177802734={\"showFilters\":false,\"employerStates\":[],\"vacancyIds\":[],\"filterUnread\":false,\"filterHasTextMessage\":false}; device_breakpoint=s; cookie_policy_agreement=true; regions=\"\"; __zzatgib-w-hh=MDA0dC0jViV+FmELHw4/aQsbSl1pCENQGC9LX3RaPR4jZkhcI0pXCwksHxEIJClPDUFjQ0YrdSk7IiRfOVURCxIXRF5cVWl1FRpLSiVueCplJS0xViR8SylEXFZ/Jh8ReHAkUgsSVy8NPjteLW8PJwsSWAkhCklpC15zXV8WPkQhbHkmPmEtb2hRFRJbEBI/CxcaGH5zI1EODl8vPV87Xn0wVioTSyk1IBlAZ0pINF0fQUtEIHIzd3QwRGseZUdaJERYUX8hC1VIM1hBEXUjeXIuOW1wNWFRHC4; tmr_detect=0%7C1796160152096; device_magritte_breakpoint=s; cfidsgib-w-hh=gaBkdxgIElweIJLXc1/75tFPbpvTUHXmfujewyTLJh99heXCszLic36G7HxwO4Pmzk7LUcgxxAjIr3lLWTyXmzk4zSaj49g7nlHrSMPiL4d98N9QlMpfR6MKfqNoFM1Ea7jS4PeOp3tFTScnomeneOQOhSN0Dgr3B5hDxw; gsscgib-w-hh=IeSxJNVm5X6NzS2wPnGoxlI2OBmXV/Xu1EuUls3Ihq1hCJHF4uFdR5c5TVeMUbtnzmrgL81Dibc1jx8HNHFUCnByB++nfHfYX+EWaMBWUpg59ShG9B+hxfRbvhNqj3+DzrdGdk1O957Us5RYIOyXVFQ9JHwX3FSo53Ug22R7WJ5JD7P86K3hUUEMbTF6gmCy7G2Axkxi+ZiJi6NCIaMhrnuRJZhHg6WOR6xrvO3uiKPyJ+YVMBmrjA9UQblb2PDd1Kk; __ddg8_=7KwrfdpR0iXairG5; __ddg10_=1796160178; fgsscgib-w-hh=ViDT691ae13071d7a564c8c7593cc7a8958ac263",
+          "active": true,
+          "description": ""
+        }
+      ],
+      "preRequestScript": "",
+      "testScript": "",
+      "auth": {
+        "authType": "inherit",
+        "authActive": true
+      },
+      "body": {
+        "contentType": null,
+        "body": null
+      },
+      "requestVariables": [],
+      "responses": {},
+      "description": null,
+      "id": "e6bc457a-884d-414e-a97e-e9bfc46c31da"
+    },
+    {
+      "v": "17",
+      "name": "ShevLil",
+      "endpoint": "https://hh.ru/shards/vacancy/contact_info",
+      "method": "GET",
+      "params": [
+        {
+          "key": "employer_id",
+          "value": "12089422",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "id",
+          "value": "139911253",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "requestCallLink",
+          "value": "true",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "searchRid",
+          "value": "1796160145417bc2a8c4133218261006",
+          "active": true,
+          "description": ""
+        }
+      ],
+      "headers": [
+        {
+          "key": "accept",
+          "value": "application/json",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "accept-language",
+          "value": "ru",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "baggage",
+          "value": "sentry-trace_id=3dbdf661187343cc90750a1cf8d96a30,sentry-sample_rand=0.762552,sentry-environment=production,sentry-release=xhh%4026.49.2.3,sentry-public_key=0cc3a09b6698423b8ca47d3478cfccac,sentry-transaction=%2Fsearch%2Fvacancy,sentry-sample_rate=0.001,sentry-sampled=false",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "priority",
+          "value": "u=1, i",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "referer",
+          "value": "https://hh.ru/search/vacancy?resume=b1e5dee4ff106681340039ed1f4a78424f6655&from=resumelist&hhtmFromLabel=vacancies_for_resume_button&hhtmFrom=my_resumes",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "sec-ch-ua",
+          "value": "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\"",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "sec-ch-ua-mobile",
+          "value": "?0",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "sec-ch-ua-platform",
+          "value": "\"Linux\"",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "sec-fetch-dest",
+          "value": "empty",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "sec-fetch-mode",
+          "value": "cors",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "sec-fetch-site",
+          "value": "same-origin",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "sentry-trace",
+          "value": "3dbdf661187343cc90750a1cf8d96a30-a27efaa47c144a87-0",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "user-agent",
+          "value": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "x-gib-fgsscgib-w-hh",
+          "value": "szUD7361e4d9defde158d7ba60818801d468048b",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "x-gib-gsscgib-w-hh",
+          "value": "crxDC5lzMttERiksy76mI6hgSln0tlysRyLhCl8cyBgGRPEHSRiZbN522Ut5jhPZTvgBppFQErNVFHxWMiIVWLr5sIyOS8eRJWZy6lwNULAxen+hjaG7XT2/GgVeqHsMNF6SSrEHu3QJKQSQLt6CflMEsiT29WJ4peUU9Vp/nMjqaTR15MC0bpNOro0yIQJQbQ8rDj/pb8OjUX21FNi2itJlyl9veKqNFJONzwRKX30zUokkuGhM90xDJAHReIYfaL8=",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "x-hhtmfrom",
+          "value": "my_resumes",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "x-hhtmsource",
+          "value": "vacancy_search_list",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "x-requested-with",
+          "value": "XMLHttpRequest",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "x-xsrftoken",
+          "value": "e17e0694b38a9f30e8d2cd4ecdce2a74",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "Cookie",
+          "value": "__ddg9_=217.70.18.63; __ddg1_=WpvjeeGDoRNW5cK8BVC8; display=desktop; crypted_hhuid=57C24378B01E9676723C26FEE0A2D49FFC79B9A2687557ABB7494DD84E988CCC; _ibc=False; _xsrf=e17e0694b38a9f30e8d2cd4ecdce2a74; hhuid=VL1JNVbZyLqrfGsPMp01PA--; GMT=3; baseline_support_reported=1; TZ=Europe%2FMoscow; HOSTILE_ON=0; iap.uid=83a325e816fe4855851b8d0aa2e718be; region_clarified=hh.ru; redirect_host=hh.ru; tmr_lvid=c8463c161b2812e815e0821c68ac09ea; tmr_lvidTS=1796158118231; domain_sid=C41KWGE_Oo1uaWV8g2Vv0%3A1796158124774; _ym_uid=1796158136339320344; _ym_d=1796158136; _ym_isad=2; hhtoken=JVV5WmvP6DHSEM1B1gV4tCiKsyMS; crypted_id=1EBC751F84C355FC69E92269C9E7D7DEA5471C6F722104504734B32F0D03E9F8; hhul=9416f0c0bd5615710be8c8894acbd14b9c8da78c5f0a8c80c4101ed244c16b50; hhrole=applicant; _hi=177802734; uxs_uid=aefcc800-edc8-11f1-b719-3b827ed6cb75; mdd=0; filters177802734={\"showFilters\":false,\"employerStates\":[],\"vacancyIds\":[],\"filterUnread\":false,\"filterHasTextMessage\":false}; device_breakpoint=l; cookie_policy_agreement=true; __zzatgib-w-hh=MDA0dC0jViV+FmELHw4/aQsbSl1pCENQGC9LX3RaPR4jZkhcI0pXCwksHxEIJClPDUFjQ0YrdSk7IiRfOVURCxIXRF5cVWl1FRpLSiVueCplJS0xViR8SylEXFZ/Jh8ReHAkUgsSVy8NPjteLW8PJwsSWAkhCklpC15zXV8WPkQhbHkmPmEtb2hRFRJbEBI/CxcaGH5zI1EODl8vPV87Xn0wVioTSyk1IBlAZ0pINF0fQUtEIHIzd3QwRGseZUdaJERYUX8hC1VIM1hBEXUjeXIuOW1wNWFRHC4; tmr_detect=0%7C1796160152096; regions=1; device_magritte_breakpoint=xxl; __ddg8_=Z75Bz5Z2iZRjQZXh; __ddg10_=1796160563; cfidsgib-w-hh=YZEMGGXXjVwGRxamxcwFzGViOS8FbTCD5eOWTChusCwtwGOwH6GH209PFaAP8feQcpnzWGRy9OJMvIFImiukYOthYRoklKUJyQWPhoAQdTHaU+8sKudqM5vkSW9u5kAEOEMg3Eesagtsz6uXuMmPmCH5u2iJEqb5hGXbfg; gsscgib-w-hh=crxDC5lzMttERiksy76mI6hgSln0tlysRyLhCl8cyBgGRPEHSRiZbN522Ut5jhPZTvgBppFQErNVFHxWMiIVWLr5sIyOS8eRJWZy6lwNULAxen+hjaG7XT2/GgVeqHsMNF6SSrEHu3QJKQSQLt6CflMEsiT29WJ4peUU9Vp/nMjqaTR15MC0bpNOro0yIQJQbQ8rDj/pb8OjUX21FNi2itJlyl9veKqNFJONzwRKX30zUokkuGhM90xDJAHReIYfaL8; fgsscgib-w-hh=szUD7361e4d9defde158d7ba60818801d468048b",
+          "active": true,
+          "description": ""
+        }
+      ],
+      "preRequestScript": "",
+      "testScript": "",
+      "auth": {
+        "authType": "inherit",
+        "authActive": true
+      },
+      "body": {
+        "contentType": null,
+        "body": null
+      },
+      "requestVariables": [],
+      "responses": {},
+      "description": null,
+      "id": "846ddcd3-5ab3-41ed-89ca-26173427acee"
+    },
+    {
+      "v": "17",
+      "name": "UnanSerAl",
+      "endpoint": "https://hh.ru/shards/vacancy/contact_info",
+      "method": "GET",
+      "params": [
+        {
+          "key": "employer_id",
+          "value": "1857985",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "id",
+          "value": "139519028",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "requestCallLink",
+          "value": "true",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "searchRid",
+          "value": "1796160145417bc2a8c4133218261006",
+          "active": true,
+          "description": ""
+        }
+      ],
+      "headers": [
+        {
+          "key": "accept",
+          "value": "application/json",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "accept-language",
+          "value": "ru",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "baggage",
+          "value": "sentry-trace_id=3dbdf661187343cc90750a1cf8d96a30,sentry-sample_rand=0.762552,sentry-environment=production,sentry-release=xhh%4026.49.2.3,sentry-public_key=0cc3a09b6698423b8ca47d3478cfccac,sentry-transaction=%2Fsearch%2Fvacancy,sentry-sample_rate=0.001,sentry-sampled=false",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "priority",
+          "value": "u=1, i",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "referer",
+          "value": "https://hh.ru/search/vacancy?resume=b1e5dee4ff106681340039ed1f4a78424f6655&from=resumelist&hhtmFromLabel=vacancies_for_resume_button&hhtmFrom=my_resumes",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "sec-ch-ua",
+          "value": "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\"",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "sec-ch-ua-mobile",
+          "value": "?0",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "sec-ch-ua-platform",
+          "value": "\"Linux\"",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "sec-fetch-dest",
+          "value": "empty",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "sec-fetch-mode",
+          "value": "cors",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "sec-fetch-site",
+          "value": "same-origin",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "sentry-trace",
+          "value": "3dbdf661187343cc90750a1cf8d96a30-a27efaa47c144a87-0",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "user-agent",
+          "value": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "x-gib-fgsscgib-w-hh",
+          "value": "Wtlc4eb6aa596ad0d603a4f50ff0af799d4be0f3",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "x-gib-gsscgib-w-hh",
+          "value": "YtGKdzAuHltW+v3Jco1Nk0r66ZFOqthEtpF61Od7WoJNzlk55mFbr7DZlqQzc1KZdk0FJhm+RkHz/p2i9bqKuakJCZ/wgRebe379r/g+vbst8exHNt6FyxzwKUssS0cN2/3NiU/OvaF8OyNZQqmPD8AMUGMMw9MOn5KicZhrAbFM7RF2XxFsVa3vQVXEi6oL0k6pJdNwU8zPktu7hAb7gHpa8cDTToSyOhYeT8KV1goZWi82LjDuNgjeAGVwbruLqxU=",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "x-hhtmfrom",
+          "value": "my_resumes",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "x-hhtmsource",
+          "value": "vacancy_search_list",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "x-requested-with",
+          "value": "XMLHttpRequest",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "x-xsrftoken",
+          "value": "e17e0694b38a9f30e8d2cd4ecdce2a74",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "Cookie",
+          "value": "__ddg9_=217.70.18.63; __ddg1_=WpvjeeGDoRNW5cK8BVC8; display=desktop; crypted_hhuid=57C24378B01E9676723C26FEE0A2D49FFC79B9A2687557ABB7494DD84E988CCC; _ibc=False; _xsrf=e17e0694b38a9f30e8d2cd4ecdce2a74; hhuid=VL1JNVbZyLqrfGsPMp01PA--; GMT=3; baseline_support_reported=1; TZ=Europe%2FMoscow; HOSTILE_ON=0; iap.uid=83a325e816fe4855851b8d0aa2e718be; region_clarified=hh.ru; redirect_host=hh.ru; tmr_lvid=c8463c161b2812e815e0821c68ac09ea; tmr_lvidTS=1796158118231; domain_sid=C41KWGE_Oo1uaWV8g2Vv0%3A1796158124774; _ym_uid=1796158136339320344; _ym_d=1796158136; _ym_isad=2; hhtoken=JVV5WmvP6DHSEM1B1gV4tCiKsyMS; crypted_id=1EBC751F84C355FC69E92269C9E7D7DEA5471C6F722104504734B32F0D03E9F8; hhul=9416f0c0bd5615710be8c8894acbd14b9c8da78c5f0a8c80c4101ed244c16b50; hhrole=applicant; _hi=177802734; uxs_uid=aefcc800-edc8-11f1-b719-3b827ed6cb75; mdd=0; filters177802734={\"showFilters\":false,\"employerStates\":[],\"vacancyIds\":[],\"filterUnread\":false,\"filterHasTextMessage\":false}; device_breakpoint=l; cookie_policy_agreement=true; __zzatgib-w-hh=MDA0dC0jViV+FmELHw4/aQsbSl1pCENQGC9LX3RaPR4jZkhcI0pXCwksHxEIJClPDUFjQ0YrdSk7IiRfOVURCxIXRF5cVWl1FRpLSiVueCplJS0xViR8SylEXFZ/Jh8ReHAkUgsSVy8NPjteLW8PJwsSWAkhCklpC15zXV8WPkQhbHkmPmEtb2hRFRJbEBI/CxcaGH5zI1EODl8vPV87Xn0wVioTSyk1IBlAZ0pINF0fQUtEIHIzd3QwRGseZUdaJERYUX8hC1VIM1hBEXUjeXIuOW1wNWFRHC4; tmr_detect=0%7C1796160152096; regions=1; device_magritte_breakpoint=xxl; __ddg8_=TQd717I3pdNNb7bL; __ddg10_=1796160752; cfidsgib-w-hh=OllQ2lkHajl1Ryvh9umZNTldVqo+tARLGbAPQdEKCU8T4c3/RSEU3N1iJvml6WCes2jhhW5dj7QDIv+RgVQXXCa2GyuvVXbMDi3E4EaMANYoFhUkFxnJ/U1psLdVylaWixXRt0RwFLEuM/aGHiFe9XG3DbCKN18tFawCfg; gsscgib-w-hh=YtGKdzAuHltW+v3Jco1Nk0r66ZFOqthEtpF61Od7WoJNzlk55mFbr7DZlqQzc1KZdk0FJhm+RkHz/p2i9bqKuakJCZ/wgRebe379r/g+vbst8exHNt6FyxzwKUssS0cN2/3NiU/OvaF8OyNZQqmPD8AMUGMMw9MOn5KicZhrAbFM7RF2XxFsVa3vQVXEi6oL0k6pJdNwU8zPktu7hAb7gHpa8cDTToSyOhYeT8KV1goZWi82LjDuNgjeAGVwbruLqxU; fgsscgib-w-hh=Wtlc4eb6aa596ad0d603a4f50ff0af799d4be0f3",
+          "active": true,
+          "description": ""
+        }
+      ],
+      "preRequestScript": "",
+      "testScript": "",
+      "auth": {
+        "authType": "inherit",
+        "authActive": true
+      },
+      "body": {
+        "contentType": null,
+        "body": null
+      },
+      "requestVariables": [],
+      "responses": {},
+      "description": null,
+      "id": "e58c2cfb-b702-40ab-af60-837dda3382c8"
+    }
+  ],
+  "headers": [],
+  "auth": {
+    "authType": "none",
+    "authActive": true
+  },
+  "variables": [],
+  "description": "",
+  "preRequestScript": "",
+  "testScript": "",
+  "id": "coll_mx57jk7a_25bb5e4d-969f-4a0a-b596-9de8fd691e7f"
+}

@@ -1,0 +1,179 @@
+{
+  "v": 12,
+  "name": "exercise1",
+  "folders": [],
+  "requests": [
+    {
+      "v": "17",
+      "name": "Linux_News",
+      "method": "GET",
+      "endpoint": "https://newsapi.org/v2/everything",
+      "params": [
+        {
+          "key": "q",
+          "value": "linux",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "pageSize",
+          "value": "100",
+          "active": true,
+          "description": ""
+        }
+      ],
+      "headers": [],
+      "preRequestScript": "",
+      "testScript": "",
+      "auth": {
+        "authType": "bearer",
+        "token": "02a5ac3d1efe4c959209744329747e2d",
+        "authActive": true
+      },
+      "body": {
+        "contentType": "application/json",
+        "body": "{\n  \"login\": \"alice\",\n  \"password\": \"SunnyBunny575\"\n}"
+      },
+      "requestVariables": [],
+      "responses": {},
+      "description": null,
+      "id": "5b03d3a4-049d-4108-a0ce-951d5ea3bfe0"
+    },
+    {
+      "v": "17",
+      "endpoint": "https://newsapi.org/v2/everything",
+      "name": "Development_News",
+      "params": [
+        {
+          "key": "q",
+          "value": "разработка",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "language",
+          "value": "ru",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "from",
+          "value": "2026-11-15",
+          "active": true,
+          "description": ""
+        }
+      ],
+      "headers": [],
+      "method": "GET",
+      "auth": {
+        "authType": "bearer",
+        "authActive": true,
+        "token": "02a5ac3d1efe4c959209744329747e2d"
+      },
+      "preRequestScript": "",
+      "testScript": "",
+      "body": {
+        "contentType": null,
+        "body": null
+      },
+      "requestVariables": [],
+      "responses": {},
+      "description": null,
+      "id": "ac6e8a9c-3db3-481c-ac84-de8be4ba2b86"
+    },
+    {
+      "v": "17",
+      "endpoint": "https://newsapi.org/v2/everything",
+      "name": "Linux_News_RU",
+      "params": [
+        {
+          "key": "q",
+          "value": "linux",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "language",
+          "value": "ru",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "pageSize",
+          "value": "10",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "page",
+          "value": "3",
+          "active": true,
+          "description": ""
+        }
+      ],
+      "headers": [],
+      "method": "GET",
+      "auth": {
+        "authType": "bearer",
+        "authActive": true,
+        "token": "02a5ac3d1efe4c959209744329747e2d"
+      },
+      "preRequestScript": "",
+      "testScript": "",
+      "body": {
+        "contentType": null,
+        "body": null
+      },
+      "requestVariables": [],
+      "responses": {},
+      "description": null,
+      "id": "c2036ffa-b3bf-456c-83c2-2008b45984e9"
+    },
+    {
+      "v": "17",
+      "endpoint": "https://newsapi.org/v2/top-headlines",
+      "name": "Headlines_science_RU",
+      "params": [
+        {
+          "key": "country",
+          "value": "ru",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "category",
+          "value": "science",
+          "active": true,
+          "description": ""
+        }
+      ],
+      "headers": [],
+      "method": "GET",
+      "auth": {
+        "authType": "bearer",
+        "authActive": true,
+        "token": "02a5ac3d1efe4c959209744329747e2d"
+      },
+      "preRequestScript": "",
+      "testScript": "",
+      "body": {
+        "contentType": null,
+        "body": null
+      },
+      "requestVariables": [],
+      "responses": {},
+      "description": null,
+      "id": "0671b604-a9d1-46f4-b7db-3fead3a23856"
+    }
+  ],
+  "headers": [],
+  "auth": {
+    "authType": "none",
+    "authActive": true
+  },
+  "variables": [],
+  "description": "",
+  "preRequestScript": "",
+  "testScript": "",
+  "id": "coll_mx3fj1uf_e0d86438-8ca8-498a-83e3-913df4175815"
+}
